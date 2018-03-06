@@ -2,4 +2,8 @@
 
 * 當 mac 中的 brew update 失敗時，可以用下列指令重裝
   * https://github.com/Homebrew/brew/issues/3285
-  * /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+```
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
