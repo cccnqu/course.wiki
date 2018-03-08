@@ -3,3 +3,10 @@
 * [Windows](windows)
 * [Linux](linux)
 * [Node.js](nodejs)
+* [網頁設計](webpage)
+* [網站設計進階](website)
+* [計算機結構](ComputerOrganization)
+* [系統程式](SystemProgramming)
+* [人工智慧](ArtificialIntelligence)
+* [軟體工程](SoftwareEngineering)
+
