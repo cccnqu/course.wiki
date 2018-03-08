@@ -25,3 +25,13 @@ $ git pull upstream master
 $ git push origin master
 ```
 
+## 失敗的處理
+
+在 Mac 上若沒問密碼且推不上去，很可能是裡面已經有設 ssh 證書，請用下列指令清掉。
+
+```
+$ git credential-osxkeychain erase
+host=github.com
+protocol=https
+<press return>
+```
