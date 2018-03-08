@@ -1,3 +1,4 @@
+* [git](git)
 * [mac](mac)
 * [windows](windows)
 * [linux](linux)
