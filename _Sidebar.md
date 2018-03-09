@@ -12,6 +12,7 @@
 * [Windows](Windows)
 * [Mac](Mac)
 * [Linux](Linux)
+* [Shell](Shell)
 * [Gcc](Gcc)
 * [Node.js](NodeJs)
 * [VisualStudioCode](VisualStudioCode)
