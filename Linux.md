@@ -2,6 +2,8 @@
 
 ## 安裝 Linux 的方法
 
+除了直接安裝到電腦、或者安裝雙作業系統之外，也可以安裝虛擬機 (VMWare, VirtualBox, Docker) 後使用 Linux。
+
 在 Windows/Mac 中可以安裝 Docker Community Edition (CE) 後使用 Linux ，請參考下列連結
 
 * https://docs.docker.com/machine/install-machine/#install-machine-directly
