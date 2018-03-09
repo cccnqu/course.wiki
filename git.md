@@ -3,7 +3,7 @@
 ## github
 
 * 到 https://github.com/cccnqu/ 選擇你上的課程，並進行 fork 動作
-* 到 wiki 區開始寫你的課程筆記，該筆記格式採用 [markdown](markdown) 語法
+* 到 wiki 區開始寫你的課程筆記，該筆記格式採用 [Markdown](Markdown) 語法
 * 看看該課程專案的結構，包含程式與 wiki 教材等等。
 
 ## 安裝
