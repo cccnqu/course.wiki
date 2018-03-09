@@ -1,0 +1,92 @@
+# Shell
+
+通常我們會用 bash shell， bash shell 通常是 UNIX/Linux 與 Mac 共用的《終端機》指令系統，連 windows 的 Power Shell 也支援這些 UNIX指令。 
+
+## 常用指令
+
+* ls -- 列出此資料夾的檔案與子資料夾
+* cd -- 切換資料夾
+* mkdir -- 建立資料夾
+* pwd -- 列出目前資料夾
+* history -- 列出之前用過的指令歷史資料
+
+使用範例：
+
+```
+PS D:\Dropbox\course\wd106b> ls
+
+
+    目錄: D:\Dropbox\course\wd106b
+
+
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+da----       2018/3/8  下午 05:51                example
+da----       2018/3/2  上午 08:00                exercise
+da----       2018/3/8  下午 05:49                more
+da----       2018/3/2  上午 08:00                project
+-a----       2018/3/9  下午 02:03            625 .gitignore
+-a----       2018/3/9  下午 02:17            738 README.md
+
+
+PS D:\Dropbox\course\wd106b> pwd
+
+Path
+----
+D:\Dropbox\course\wd106b
+
+
+PS D:\Dropbox\course\wd106b> cd example
+PS D:\Dropbox\course\wd106b\example> mkdir test
+
+
+    目錄: D:\Dropbox\course\wd106b\example
+
+
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+d-----       2018/3/9  下午 02:53                test
+
+
+PS D:\Dropbox\course\wd106b\example> ls
+
+
+    目錄: D:\Dropbox\course\wd106b\example
+
+
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+da----       2018/3/9  下午 02:03                01-html
+da----       2018/3/8  下午 04:45                02-css
+da----       2018/3/2  上午 07:26                03-bootstrap
+da----       2018/3/1  上午 09:26                04-nodejs
+da----     2017/12/28  下午 04:48                05-electronjs
+da----       2018/3/2  上午 07:50                06-domjs
+da----       2018/3/2  上午 07:36                08-jquery
+da----       2018/3/8  下午 05:50                09-firebase
+da----       2018/3/1  上午 08:32                10-vuejs
+da----       2018/3/9  下午 02:53                test
+-a----       2018/3/2  上午 08:00              0 README.md
+
+
+PS D:\Dropbox\course\wd106b\example> rmdir test
+PS D:\Dropbox\course\wd106b\example> ls
+
+
+    目錄: D:\Dropbox\course\wd106b\example
+
+
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+da----       2018/3/9  下午 02:03                01-html
+da----       2018/3/8  下午 04:45                02-css
+da----       2018/3/2  上午 07:26                03-bootstrap
+da----       2018/3/1  上午 09:26                04-nodejs
+da----     2017/12/28  下午 04:48                05-electronjs
+da----       2018/3/2  上午 07:50                06-domjs
+da----       2018/3/2  上午 07:36                08-jquery
+da----       2018/3/8  下午 05:50                09-firebase
+da----       2018/3/1  上午 08:32                10-vuejs
+-a----       2018/3/2  上午 08:00              0 README.md
+```
+
