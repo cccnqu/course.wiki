@@ -14,5 +14,6 @@
 
 《系統程式課程》中老師使用 Node.js 與 JavaScript 進行示範， 但是也會教授《C 語言》 ，而且建議學生實作時採用 《C 語言實作》，因此您應該要學會 [gcc](Gcc) 這套編譯開發工具，並且在寫較大專案時採用 make 進行編譯建置。
 
-另外有關這些工具在 [Windows](Windows) 、 [Linux](Linux) 、 [Mac](Mac) 當中的使用方式，都可以參考此 wiki 文件區的說明。
+另外有關這些工具在 [Windows](Windows) 、 [Linux](Linux) 、 [Mac](Mac) 當中比較常見的問題與解決方式，都可以參考此 wiki 文件區的說明。
+
 
