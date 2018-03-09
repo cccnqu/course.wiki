@@ -2,7 +2,7 @@
 
 ## 安裝 Linux 的方法
 
-在 Windows/Mac 中可以採用 docker machine 的方式安裝，請參考下列連結
+在 Windows/Mac 中可以安裝 Docker Community Edition (CE) 後使用 Linux ，請參考下列連結
 
 * https://docs.docker.com/machine/install-machine/#install-machine-directly
 
