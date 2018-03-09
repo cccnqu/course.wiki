@@ -12,7 +12,7 @@
 * [Windows](Windows)
 * [Mac](Mac)
 * [Linux](Linux)
+* [Gcc](Gcc)
 * [Node.js](Nodejs)
-* [C](C)
 
 
