@@ -35,6 +35,17 @@ $ xcode-select --install
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
+## git push 失敗時的處理
+
+在 Mac 上若沒問密碼且推不上去，很可能是裡面已經有設 ssh 證書，請用下列指令清掉。
+
+```
+$ git credential-osxkeychain erase
+host=github.com
+protocol=https
+<press return>
+```
+
 # go
 
 * http://steventtud.logdown.com/posts/2016/01/09/install-go-in-mac-osx-with-homebrew
