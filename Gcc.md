@@ -21,4 +21,3 @@ compilation terminated.
 ```
 
 看到上述訊息代表你的 gcc 已經安裝成功了！
-
