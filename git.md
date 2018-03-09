@@ -53,7 +53,7 @@ $ git push origin master
 $ git pull
 ```
 
-## 失敗的處理
+## git push 失敗時的處理
 
 在 Mac 上若沒問密碼且推不上去，很可能是裡面已經有設 ssh 證書，請用下列指令清掉。
 
