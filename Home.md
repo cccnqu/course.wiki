@@ -10,7 +10,7 @@
 
 《 [網頁設計](WebPage) 、 [網站設計進階](WebSite) 、 [系統程式](SystemProgramming) 、 [人工智慧](ArtificialIntelligence) 、 [軟體工程](SoftwareEngineering) 》等課程都會使用 [Node.js](Nodejs) 作為主要開發工具， 所以最好學會 Node.js 與 JavaScript 。
 
-二年級的《 [計算機結構](ComputerOrganization) 和 [系統程式](SystemProgramming) 》 均採用 [Nand2tetris](http://www.nand2tetris.org/) 這門網路課程，該課程主要為一系列實作習題，讓您可以從電腦硬體一路設計到系統軟體，從《邏輯閘、ALU、暫存器、CPU》一路設計到《組譯器、虛擬機、編譯器、作業系統》 全部實作一遍， 是非常實作導向的課程。 (另外我會自行補充必要的理論部分，以及更深入的技術領域) 。
+二年級的《 [計算機結構](ComputerOrganization) 和 [系統程式](SystemProgramming) 》 均採用 [Nand2tetris](http://www.nand2tetris.org/) 這門網路課程，該課程主要為一系列實作習題，讓您可以從《電腦硬體一路設計到系統軟體》，從《邏輯閘、ALU、暫存器、CPU》一路設計到《組譯器、虛擬機、編譯器、作業系統》 全部實作一遍， 是非常實作導向的課程。 (另外我會自行補充必要的理論部分，以及更深入的技術領域) 。
 
 《系統程式課程》中老師使用 Node.js 與 JavaScript 進行示範， 但是也會教授《C 語言》 ，而且建議學生實作時採用 《C 語言實作》，因此您應該要學會 [gcc](Gcc) 這套編譯開發工具，並且在寫較大專案時採用 make 進行編譯建置。
 
