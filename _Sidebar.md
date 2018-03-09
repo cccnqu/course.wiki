@@ -13,7 +13,7 @@
 * [Mac](Mac)
 * [Linux](Linux)
 * [Gcc](Gcc)
-* [Node.js](Nodejs)
+* [Node.js](NodeJs)
 * [VisualStudioCode](VisualStudioCode)
 
 
