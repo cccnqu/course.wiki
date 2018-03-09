@@ -1,6 +1,28 @@
 # git 的用法
 
-## 最常用的指令
+## github
+
+* 到 https://github.com/cccnqu/ 選擇你上的課程，並進行 fork 動作
+* 到 wiki 區開始寫你的課程筆記，該筆記格式採用 [markdown](markdown) 語法
+* 看看該課程專案的結構，包含程式與 wiki 教材等等。
+
+## 安裝
+
+* 到 https://git-scm.com/downloads 下載 git 軟體並安裝
+* 打入 git 指令，應該會出現下列訊息
+
+```
+csienqus-iMac:~ csienqu$ git
+usage: git [--version] [--help] [-C <path>] [-c name=value]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | --no-pager] [--no-replace-objects] [--bare]
+           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]
+           <command> [<args>]
+
+...
+``` 
+
+## 最常用的 git 指令
 
 ```
 $ git clone https://github.com/cccnqu/sp106b.git
@@ -23,6 +45,12 @@ $ git pull upstream master
 
 ```
 $ git push origin master
+```
+
+## 同步自己在 github 上的資料 -- 拉取
+
+```
+$ git pull
 ```
 
 ## 失敗的處理
