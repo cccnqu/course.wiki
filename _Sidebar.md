@@ -9,9 +9,10 @@
 ## 工具
 * [Git](Git)
 * [Markdown](Markdown)
-* [Mac](Mac)
 * [Windows](Windows)
+* [Mac](Mac)
 * [Linux](Linux)
 * [Node.js](Nodejs)
+* [C](C)
 
 
