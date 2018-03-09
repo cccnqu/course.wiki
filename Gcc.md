@@ -2,8 +2,6 @@
 
 本指南適用於《陳鍾誠的課程》 ，特別是《系統程式課程》！ 
 
-## 常見的錯誤與解決方法
-
 ## 在 windows 中安裝 gcc 的方法
 
 要在 Windows 中使用 C 語言，您可以安裝 CodeBlocks ，請到下列網址下載 codeblocks-xx.xxmingw-setup.exe 那一版 (注意是要有 MinGW 的版本)。
