@@ -9,12 +9,12 @@
 ## 工具
 * [Git](Git)
 * [Markdown](Markdown)
-* [Windows](Windows)
-* [Mac](Mac)
-* [Linux](Linux)
 * [Shell](Shell)
 * [Gcc](Gcc)
 * [Node.js](NodeJs)
 * [VisualStudioCode](VisualStudioCode)
+* [Windows](Windows)
+* [Mac](Mac)
+* [Linux](Linux)
 
 
