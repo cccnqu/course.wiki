@@ -2,7 +2,7 @@
 
 本指南適用於《陳鍾誠的課程》 ，特別是《系統程式課程》！ 
 
-## gcc
+## 在 windows 中安裝 gcc 的方法
 
 要在 Windows 中使用 C 語言，您可以安裝 CodeBlocks ，記得要 gcc 的路徑到《系統路徑 PATH》中，這樣您才能在 《命令提示字元 cmd》中，以及 PowerShell 當中使用 gcc 指令。 
 
