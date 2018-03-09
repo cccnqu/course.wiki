@@ -10,7 +10,7 @@
 * pwd -- 列出目前資料夾
 * history -- 列出之前用過的指令歷史資料
 
-使用範例：
+使用範例：(此範例是在 Power Shell 中的操作結果)
 
 ```
 PS D:\Dropbox\course\wd106b> ls
@@ -88,5 +88,23 @@ da----       2018/3/2  上午 07:36                08-jquery
 da----       2018/3/8  下午 05:50                09-firebase
 da----       2018/3/1  上午 08:32                10-vuejs
 -a----       2018/3/2  上午 08:00              0 README.md
+
+PS D:\Dropbox\course\wd106b\example> history
+
+  Id CommandLine
+  -- -----------
+   1 cd .\wd106b\
+   2 git add -A
+   3 git commit -m "organize example"
+   4 git push origin master
+   5 git pull
+   6 ls
+   7 pwd
+   8 cd example
+   9 mkdir test
+  10 ls
+  11 rmdir test
+  12 ls
+
 ```
 
