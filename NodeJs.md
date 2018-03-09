@@ -17,6 +17,12 @@ Node.js 是一個 JavaScript 語言的執行環境，主要用來撰寫《網站
 $ node hello.js
 ```
 
+## npm 套件管理員
+
+若需要安裝套件時，可以用 `npm install 套件名稱` 來安裝套件。
+
+如果需要將您的程式變成專案，發佈給其他人用，可以用 npm init 指令，該指令會建立 package.json 檔案，然後透過 npm publish 指令，就可以發佈套件給其他人用了！
+
 ## 參考資源
 
 * https://mdbookspace.com/view/ccc/js1.md
