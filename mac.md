@@ -14,6 +14,8 @@ Finder 就是 Mac 的檔案總管，和 windows 不同的是按下《複製》�
 
 您可以在桌面 (Desktop) 建立自己需要用的資料夾，或者在《應用》裡選取自己需要的應用程式，包含《工具/終端機》與《VisualStudioCode》都是本課程常用的應用程式。
 
+## gcc
+
 如果您打 gcc 後發現系統不認識這個指令，那代表您的 Xcode Command Line Tools 沒有裝好，可以用下列指令安裝之：
 
 ```
