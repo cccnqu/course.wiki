@@ -8,5 +8,15 @@
 
 設定方法是在《控制台/系統及安全性/系統/進階系統設定/進階》 中選取環境變數，然後將您的 gcc.exe 所在的路徑 (通常是 "C:\Program Files (x86)\CodeBlocks\MinGW\bin" )加入到《系統變數/PATH》中。
 
+注意：設定完系統變數之後，必須重新啟動 cmd, shell 或 VisualStudioCode 才能生效，此時打 gcc 會出現如下訊息：
+
+```
+$ gcc
+gcc.exe: fatal error: no input files
+compilation terminated.
+```
+
+看到上述訊息代表你的 gcc 已經安裝成功了！
+
 
 
