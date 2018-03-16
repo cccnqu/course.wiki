@@ -37,7 +37,8 @@ $ git add -A
 $ git commit -m "xxxxxxxx"
 $ git push origin master
 Username : xxxxxx
-Password :              注意：在這裡你打任何字，都不會印出來 (也不會印 * 號)，這是正常的。 (不要覺得自己打錯了 ....)
+Password : 
+注意：在 Password 裡你打任何字，都不會印出來 (也不會印 * 號)，這是正常的。 (不要覺得為何打了沒反應 ....)
 ...
 ```
 
