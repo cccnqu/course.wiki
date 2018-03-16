@@ -36,8 +36,8 @@ $ cd wd106b  註: 切換到 clone 的資料夾 wd106b 當中
 $ git add -A
 $ git commit -m "xxxxxxxx"
 $ git push origin master
-Username : xxxxxx
-Password : 
+Username : xxxxxx    <-- 輸入你的帳號 (github 上的)
+Password :           <-- 輸入你的密碼
 注意：在 Password 裡你打任何字，都不會印出來 (也不會印 * 號)，這是正常的。 (不要覺得為何打了沒反應 ....)
 ...
 ```
