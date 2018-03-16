@@ -96,4 +96,5 @@ $ git push origin master
 * [Yodalee 的 Git 教學影片系列](http://yodalee.blogspot.tw/2017/12/git-video.html?m=1)
 * [陳鍾誠的軟體工程課 -- Git 指南](https://github.com/cccnqu/se106a/wiki/git.md)
 * [陳鍾誠的軟體工程課 -- Github 指南](https://github.com/cccnqu/se106a/wiki/github.md)
+* [利用 Github Classroom 加 Travis CI 打造改作業系統](https://blog.techbridge.cc/2018/02/03/github-classroom-and-travis-ci/)
 
