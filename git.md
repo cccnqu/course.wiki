@@ -88,4 +88,5 @@ $ git push origin master
 * [Pro Git book 簡體中文版](https://git-scm.com/book/zh/v2)
 * [Yodalee 的 Git 教學影片系列](http://yodalee.blogspot.tw/2017/12/git-video.html?m=1)
 * [陳鍾誠的軟體工程課 -- Git 指南](https://github.com/cccnqu/se106a/wiki/git.md)
+* [陳鍾誠的軟體工程課 -- Github 指南](https://github.com/cccnqu/se106a/wiki/github.md)
 
