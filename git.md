@@ -12,7 +12,7 @@
 * 打入 git 指令，應該會出現下列訊息
 
 ```
-csienqus-iMac:~ csienqu$ git
+$ git
 usage: git [--version] [--help] [-C <path>] [-c name=value]
            [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
            [-p | --paginate | --no-pager] [--no-replace-objects] [--bare]
@@ -26,10 +26,43 @@ usage: git [--version] [--help] [-C <path>] [-c name=value]
 
 ```
 $ git clone https://github.com/cccnqu/wd106b.git
+... 加入一些新檔案，或者修改某些檔案後 ...
 $ git add -A
-$ git commit -m "modify at lecture 2"
+$ git commit -m "xxxxxxxx"
 $ git push origin master
 ```
+
+如果你是第一次在自己電腦上用 git push，那麼必須要先設定自己的 email 和 name， name 必須是 github 上的帳號。
+
+```
+$ git config --global user.email "xxxxx@gmail.com"
+$ git config --global user.name "xxxxx"
+```
+
+## git push 失敗時的處理
+
+在 Mac 上若沒問密碼且推不上去，很可能是裡面已經有設 ssh 證書，請用下列指令清掉。
+
+```
+$ git credential-osxkeychain erase
+host=github.com
+protocol=https
+<press return>
+```
+
+如果 github 上的版本比你 local 的新，那麼可能會有訊息提示，此時可以用 pull 把遠端新的資料拉下來，指令如下：
+
+```
+$ git pull origin master
+```
+
+## 架網站
+
+若要用 github 架網站，上傳後把 github 網頁的網址貼到 rawgit 上
+
+* https://rawgit.com/
+
+得到的網址就是公開網頁的網址，用瀏覽器看就行了！
 
 ## 與老師的專案同步
 
@@ -47,19 +80,3 @@ $ git pull upstream master
 $ git push origin master
 ```
 
-## 同步自己在 github 上的資料 -- 拉取
-
-```
-$ git pull
-```
-
-## git push 失敗時的處理
-
-在 Mac 上若沒問密碼且推不上去，很可能是裡面已經有設 ssh 證書，請用下列指令清掉。
-
-```
-$ git credential-osxkeychain erase
-host=github.com
-protocol=https
-<press return>
-```
