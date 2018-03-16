@@ -36,6 +36,9 @@ $ cd wd106b  註: 切換到 clone 的資料夾 wd106b 當中
 $ git add -A
 $ git commit -m "xxxxxxxx"
 $ git push origin master
+Username : xxxxxx
+Password :              注意：在這裡你打任何字，都不會印出來 (也不會印 * 號)，這是正常的。 (不要覺得自己打錯了 ....)
+...
 ```
 
 如果你是第一次在自己電腦上用 git push，那麼必須要先設定自己的 email 和 name， name 必須是 github 上的帳號。
