@@ -83,3 +83,8 @@ $ git pull upstream master
 $ git push origin master
 ```
 
+## 更深入的 git 教學資源
+
+* [Pro Git book 簡體中文版](https://git-scm.com/book/zh/v2)
+* [Yodalee 的 Git 教學影片系列](http://yodalee.blogspot.tw/2017/12/git-video.html?m=1)
+
