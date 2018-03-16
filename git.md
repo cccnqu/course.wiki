@@ -25,7 +25,8 @@ usage: git [--version] [--help] [-C <path>] [-c name=value]
 ## 最常用的 git 指令
 
 ```
-$ git clone https://github.com/cccnqu/wd106b.git
+$ git clone https://github.com/xxxxxxx/wd106b.git
+... 若你是修改後還要推回的，xxxxxxx 應該是你自己的帳號，若只是要 clone 老師的，那 xxxxxx 應該是 cccnqu
 ... 加入一些新檔案，或者修改某些檔案後 ...
 $ git add -A
 $ git commit -m "xxxxxxxx"
