@@ -90,6 +90,10 @@ $ git pull upstream master
 $ git push origin master
 ```
 
+## 圖形介面
+
+* [GitKraken – 好用的垮平台Git GUI](https://wordpress.lokidea.com/blog/1624/gitkraken-%E5%A5%BD%E7%94%A8%E7%9A%84%E5%9E%AE%E5%B9%B3%E5%8F%B0git-gui/)
+
 ## 更深入的 git 教學資源
 
 * [Pro Git book 簡體中文版](https://git-scm.com/book/zh/v2)
