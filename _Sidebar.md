@@ -17,5 +17,6 @@
 * [Windows](Windows)
 * [Mac](Mac)
 * [Linux](Linux)
+* [參考資源](Reference)
 
 
