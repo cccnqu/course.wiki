@@ -66,6 +66,8 @@ protocol=https
 $ git pull origin master
 ```
 
+在 WINDOWS 底下，可以用 控制台\所有控制台項目\認證管理員\WINDOWS 認證 去刪除 GITHUB 的證書，然後再重新 push 就行了!
+
 ## 架網站
 
 若要用 github 架網站，上傳後把 github 網頁的網址貼到 rawgit 上
