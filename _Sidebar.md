@@ -19,4 +19,9 @@
 * [Linux](Linux)
 * [參考資源](Reference)
 
+## 訊息
+
+* [給新鮮人](freshman)
+* [給畢業生](graduate)
+
 
