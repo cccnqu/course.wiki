@@ -7,11 +7,24 @@
 
 ## LaTex
 
-http://latex.codecogs.com/gif.latex?\int_0^{\infty}f(x)dx
+MathJax :
+
+* https://arachnoid.com/latex/ (使用 mimetex，打 \\ 可換行)
+
+
+codcogs: (mimetex)
+
+* https://www.codecogs.com/eqnedit.php
+  * http://latex.codecogs.com/gif.latex?\int_0^{\infty}f(x)dx
 
 顯示為：
 
 ![equation](http://latex.codecogs.com/gif.latex?\int_0^{\infty}f(x)dx)
+
+KaTex : 
+
+* https://khan.github.io/KaTeX/
+
 
 ## Search
 
