@@ -7,9 +7,9 @@
 
 ## LaTex
 
-MathJax :
+MathJax : 
 
-* https://arachnoid.com/latex/ (使用 mimetex，打 \\ 可換行)
+* https://arachnoid.com/latex/ (讚！使用 mimetex，打 \\ 可換行)
 
 
 codcogs: (mimetex)
