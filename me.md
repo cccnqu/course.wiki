@@ -10,7 +10,7 @@
 MathJax : 
 
 * https://arachnoid.com/latex/ (讚！使用 mimetex，打 \\ 可換行)
-
+  * 註: 搭配 Google 雲端硬碟可以撰寫數學式貼到 medium 中
 
 codcogs: (mimetex)
 
