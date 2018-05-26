@@ -17,7 +17,10 @@
 * [Windows](Windows)
 * [Mac](Mac)
 * [Linux](Linux)
-* [參考資源](Reference)
+
+## 資源
+* [文章](Reference)
+* [影片](Video)
 
 ## 訊息
 
