@@ -1,5 +1,8 @@
 # 給我自己
 
+## 學習
+* [漢語拼音](chineseSpell)
+
 ## 工具
 
 * 問卷調查 -- https://www.surveycake.com/
